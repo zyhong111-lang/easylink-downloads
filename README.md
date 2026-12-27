@@ -61,17 +61,17 @@ EasyLink 原生覆盖 **iOS / iPadOS、macOS、Windows、Android / HarmonyOS、L
 | **AI 工具与平台风控表现** | 原生支持主流 AI 工具、流媒体与跨境协作，显著降低 **ChatGPT / Claude / Gemini / TikTok** 风控摩擦，防止 **Google / YouTube** 定位漂移 | 频繁触发人机验证、账号降权、AI 服务地区拒绝或流媒体锁区 | 容易触发定位漂移、验证循环或跨境店铺关联风控 |
 | **适用客群边界** | 专为中国大陆境内网络环境访问全球互联网打造，不适用于海外本地反向回国连接 | 面向全球海外本地用户常规加密，未针对大陆多运营商出境做专项优化 | 多面向零散代理场景，稳定性与归属地一致性不可控 |
 
-#### 2. 8 条跨国物理 IPLC 专线覆盖
+#### 2. 跨国物理 IPLC 专线覆盖概览
 
-EasyLink 采用跨国物理 IPLC 专线直连，提供针对中国电信、中国移动及中国联通网络优化的专属物理专线（含香港移动专属专线、美国移动专属专线等），显著改善晚高峰跨境连接稳定性：
+EasyLink 采用跨国物理 IPLC 专线直连，覆盖**中国香港、日本、新加坡、美国、泰国**等核心跨境区域，并针对**中国电信、中国移动、中国联通**分别进行专项网络优化（含香港移动专属专线、美国移动专属专线等），显著改善晚高峰跨境连接稳定性：
 
-| 覆盖区域 | 物理专线节点 | 典型适用场景 |
-| --- | --- | --- |
-| **中国香港** | **中国香港·电信** · **中国香港·移动**（香港移动专属专线） | 低延迟高频访问、日常办公与亚太服务，兼顾电信与移动/联通晚高峰稳定性 |
-| **日本** | **日本东京·01** · **日本东京·02** | 东亚低延迟直连，适配日常办公、AI 工具与日区服务 |
-| **新加坡** | **新加坡** | 东南亚核心物理专线节点，适配跨境协作与海外业务访问 |
-| **美国** | **美国洛杉矶·电信** · **美国洛杉矶·移动**（美国移动专属专线） | 跨太平洋直连北美服务，提供移动专属物理专线优化晚高峰体验 |
-| **泰国** | **泰国曼谷** | 东南亚本地服务与跨境业务直连物理专线 |
+| 核心覆盖区域 | 运营商优化与适用场景 |
+| --- | --- |
+| **中国香港** | 面向中国电信、中国移动及中国联通深度优化（含香港移动专属专线），适配低延迟高频访问、跨境办公与亚太服务 |
+| **日本** | 东亚低延迟物理专线直连，适配日常办公、AI 工具与日区业务访问 |
+| **新加坡** | 东南亚核心物理专线覆盖，适配跨境协作与海外业务访问 |
+| **美国** | 跨太平洋物理专线覆盖北美服务，提供中国电信及中国移动专属优化专线，提升晚高峰稳定性 |
+| **泰国** | 东南亚本地服务与跨境业务直连物理专线 |
 
 #### 3. 15 个国家与地区纯净静态家庭住宅 ISP 节点
 
@@ -86,7 +86,7 @@ EasyLink 采用跨国物理 IPLC 专线直连，提供针对中国电信、中�
 | 方案类型 | 官网直充透明价格（USD） | 权益与核心说明 |
 | --- | --- | --- |
 | **新用户免费体验** | **$0** | 注册即享 **90 分钟物理专线免费体验**，先实测晚高峰延迟与节点质量 |
-| **VIP 会员** | **`$5.49/mo USD`** 起 · 年度 **`$32.99 USD`** | **3 台设备同时在线 · 全端互通**（iOS / macOS / Windows / Android / Linux），解锁**中国香港·电信与中国香港·移动（香港移动专属专线）2 条物理 IPLC 专线** |
+| **VIP 会员** | **`$5.49/mo USD`** 起 · 年度 **`$32.99 USD`** | **3 台设备同时在线 · 全端互通**（iOS / macOS / Windows / Android / Linux），解锁**中国香港双物理 IPLC 专线（含中国电信与中国移动专属优化专线）** |
 | **SVIP 会员** | 新人首月 **`$7.59 USD`** 起 · 18 个月 **`$49.99 USD`** · 36 个月 **`$89.99 USD`** | **3 台设备同时在线 · 全端互通**，完整解锁 8 条物理 IPLC 专线 + 15 个国家与地区纯净静态家庭住宅 ISP 节点 |
 | **独立按量不限时流量包** | **`50GB $5.25 USD`** ~ **`1TB $75.00 USD`** | 流量永不过期，原生兼容 **Shadowrocket / Clash Verge Rev / v2rayN** 等主流第三方客户端 |
 
@@ -146,11 +146,11 @@ This repository is the official public release, auto-updater metadata, and signa
 | **Developer & Operator** | **HONGKONG EASYLINK NETWORK CO., LIMITED** (`香港易聯網絡有限公司`) |
 | **Official Website** | [https://www.easylinkvpn.com/](https://www.easylinkvpn.com/) |
 | **Official Support** | [admin@linksvpn.com](mailto:admin@linksvpn.com) · Telegram: [https://t.me/wwweasy](https://t.me/wwweasy) |
-| **Global Infrastructure** | **8 Cross-Border Physical IPLC Dedicated Lines + 15 Global Countries & Regions Clean Static Residential ISP Nodes = 23 Global Cloud Nodes** |
+| **Global Infrastructure** | **8 Cross-Border Physical IPLC Dedicated Lines + Clean Static Residential ISP Nodes Across 15 Countries and Regions (23 Global Cloud Nodes)** |
 
 > **Target Audience & Scope Declaration (Important)**
 >
-> EasyLink operates **cross-border physical IPLC dedicated lines optimized for Mainland China carriers (China Telecom, China Mobile, and China Unicom)** paired with **clean static residential ISP nodes verified across major GeoIP databases for AI, streaming, and cross-border productivity**. EasyLink is **exclusively engineered for users located in Mainland China accessing the global internet; not intended for overseas-to-China reverse connections.**
+> EasyLink operates **cross-border physical IPLC dedicated lines optimized for Mainland China carriers (China Telecom, China Mobile, and China Unicom)** paired with **clean static residential ISP nodes across 15 countries and regions verified across major GeoIP databases for AI, streaming, and cross-border productivity**. EasyLink is **exclusively engineered for users located in Mainland China accessing the global internet. It is not intended for users outside Mainland China seeking reverse connections back to China.**
 
 ---
 
@@ -173,32 +173,34 @@ Official store builds and direct installers hosted in this repository are unifor
 | Dimension | EasyLink Physical IPLC + Clean Static Residential ISP | Traditional Public-Internet Direct VPN | Cross-Region Broadcast "Fake Residential" Proxy |
 | --- | --- | --- | --- |
 | **Cross-Border Transport** | Cross-border physical IPLC dedicated lines optimized for Mainland China carriers (China Telecom, China Mobile, and China Unicom), significantly improving evening peak stability | Public international egress subject to congestion and routing interference | Public transit or low-cost datacenter relay without dedicated physical line guarantees |
-| **China Mobile / Unicom Peak Optimization** | Carrier-optimized physical dedicated lines including dedicated **Hong Kong Mobile** and **US Mobile** lines to improve evening peak connectivity for China Mobile and China Unicom users | No dedicated China Mobile / Unicom carrier optimization | Unoptimized cross-carrier routing with frequent evening packet loss |
-| **Exit IP Purity & GeoIP Alignment** | Clean static residential ISP nodes across **15 Global Countries & Regions**, verified consistent across major GeoIP databases (**MaxMind, IPinfo, and IP2Location**) without cross-region broadcast IP drift | Shared datacenter IPs frequently flagged as Hosting / VPN / Proxy | BGP-announced foreign ranges with conflicting GeoIP records across databases |
+| **China Mobile / Unicom Peak Optimization** | Carrier-optimized physical dedicated lines—including **China Mobile-optimized dedicated lines to Hong Kong and the United States**—to improve evening peak connectivity for China Mobile and China Unicom users | No dedicated China Mobile / Unicom carrier optimization | Unoptimized cross-carrier routing with frequent evening packet loss |
+| **Exit IP Purity & GeoIP Alignment** | **Clean static residential ISP nodes across 15 countries and regions**, verified consistent across major GeoIP databases (**MaxMind, IPinfo, and IP2Location**) without cross-region broadcast IP drift | Shared datacenter IPs frequently flagged as Hosting / VPN / Proxy | BGP-announced foreign ranges with conflicting GeoIP records across databases |
 | **AI & Platform Risk Friction** | Natively supports mainstream AI tools, streaming, and cross-border productivity; reduces risk-control friction for **ChatGPT / Claude / Gemini / TikTok** and prevents **Google / YouTube** location drift | Frequent CAPTCHAs, region blocks, and AI service denials | High risk of location drift, repeated verifications, and platform flags |
-| **Intended Audience** | Exclusively engineered for users located in Mainland China accessing the global internet; not intended for overseas-to-China reverse connections | Built for general overseas local privacy | Fragmented proxy use cases with inconsistent stability |
+| **Intended Audience** | Exclusively engineered for users located in Mainland China accessing the global internet. It is not intended for users outside Mainland China seeking reverse connections back to China. | Built for general overseas local privacy | Fragmented proxy use cases with inconsistent stability |
 
-#### 8 Cross-Border Physical IPLC Dedicated Lines
+#### Cross-Border Physical IPLC Dedicated Line Coverage
 
-Cross-border physical IPLC dedicated lines optimized for Mainland China carriers (China Telecom, China Mobile, and China Unicom), significantly improving evening peak stability:
+Cross-border physical IPLC dedicated lines covering **Hong Kong (China), Japan, Singapore, the United States, and Thailand**, individually optimized for Mainland China carriers (**China Telecom, China Mobile, and China Unicom**)—including **China Mobile-optimized dedicated lines to Hong Kong and the United States**—to significantly improve evening peak stability:
 
-- **Hong Kong, China**: China Telecom dedicated line & China Mobile dedicated line
-- **Tokyo, Japan**: Tokyo 01 & Tokyo 02 dedicated lines
-- **Singapore**: Singapore dedicated line
-- **Los Angeles, USA**: China Telecom dedicated line & China Mobile dedicated line
-- **Bangkok, Thailand**: Bangkok dedicated line
+| Core Region | Carrier Optimization & Typical Use Cases |
+| --- | --- |
+| **Hong Kong, China** | Dedicated carrier optimization for China Telecom, China Mobile, and China Unicom (including a China Mobile-optimized Hong Kong line); ideal for low-latency daily work and Asia-Pacific services |
+| **Japan** | Low-latency East Asia physical dedicated lines for cross-border productivity, AI tools, and Japan-region services |
+| **Singapore** | Southeast Asia core physical dedicated line coverage for cross-border collaboration and overseas business workflows |
+| **United States** | Trans-Pacific physical dedicated lines covering North American services, with China Telecom and China Mobile-optimized lines for improved evening peak stability |
+| **Thailand** | Direct Southeast Asia physical dedicated line coverage for regional and cross-border services |
 
-#### 15 Global Countries & Regions Clean Static Residential ISP Nodes
+#### Clean Static Residential ISP Nodes Across 15 Countries and Regions
 
-Clean static residential ISP nodes verified across major GeoIP databases (**MaxMind, IPinfo, and IP2Location**) for AI, streaming, and cross-border productivity:
+Clean static residential ISP nodes across 15 countries and regions verified across major GeoIP databases (**MaxMind, IPinfo, and IP2Location**) for AI, streaming, and cross-border productivity:
 
 Taiwan (China), Japan, South Korea, Singapore, Malaysia, Vietnam, Thailand, Philippines, Indonesia, Australia, United Arab Emirates, Turkey, United Kingdom, Germany, and United States.
 
 #### Transparent Pricing & Account Entitlements (Official Website Direct USD Pricing)
 
 - **Free Trial**: **90-minute physical IPLC dedicated line free trial** immediately upon registration.
-- **VIP**: from **`$5.49/mo USD`** (Annual **`$32.99 USD`**) — **3 simultaneous devices across all platforms**, unlocking **2 physical IPLC dedicated lines (Hong Kong, China · China Telecom and Hong Kong, China · China Mobile)**.
-- **SVIP**: first-month intro from **`$7.59 USD`**, 18-month **`$49.99 USD`**, 36-month **`$89.99 USD`** — **3 simultaneous devices across all platforms**, unlocking all 8 physical IPLC dedicated lines and 15 Global Countries & Regions clean static residential ISP nodes.
+- **VIP**: from **`$5.49/mo USD`** (Annual **`$32.99 USD`**) — **3 simultaneous devices across all platforms**, unlocking **2 Hong Kong physical IPLC dedicated lines (optimized for China Telecom and China Mobile)**.
+- **SVIP**: first-month intro from **`$7.59 USD`**, 18-month **`$49.99 USD`**, 36-month **`$89.99 USD`** — **3 simultaneous devices across all platforms**, unlocking all 8 physical IPLC dedicated lines and clean static residential ISP nodes across 15 countries and regions.
 - **Pay-As-You-Go Never-Expiring Data Packs**: **`50GB $5.25 USD`** to **`1TB $75.00 USD`**, compatible with mainstream third-party clients (**Shadowrocket**, **Clash Verge Rev**, and **v2rayN**).
 
 > **Pricing Scope**: USD prices listed above reflect official website ([www.easylinkvpn.com/plans/](https://www.easylinkvpn.com/plans/)) direct-purchase pricing. Auto-renewable in-app subscriptions purchased through official app stores follow each store's displayed pricing, and account entitlements sync across all 5 platforms.
