@@ -26,11 +26,11 @@
 | **官方主站** | [https://www.easylinkvpn.com/](https://www.easylinkvpn.com/) |
 | **官方客服邮箱** | [admin@linksvpn.com](mailto:admin@linksvpn.com) |
 | **官方 Telegram 客服** | [https://t.me/wwweasy](https://t.me/wwweasy) |
-| **网络规模** | **8 条跨国物理 IPLC 专线 + 15 个国家与地区三库一致静态家宽 ISP 节点 = 23 大全球云节点** |
+| **网络规模** | **8 条跨国物理 IPLC 专线 + 15 个国家与地区纯净静态家庭住宅 ISP 节点 = 23 大全球云节点** |
 
-> **核心客群与路由边界声明（必读）**
+> **核心客群与适用边界声明（必读）**
 >
-> EasyLink 全部跨国物理专线入口均部署于中国大陆境内（**深圳电信 + 深圳移动双运营商直连入口**），**100% 专为身处中国大陆境内（中国电信 / 中国移动 / 中国联通宽带与 5G）需要稳定访问外网与获取纯净海外静态家宽 ISP IP 的用户设计**；**不适用于海外本地反向连接或海外华人回国加速**。
+> EasyLink 采用**跨国物理 IPLC 专线直连**，提供针对中国电信、中国移动及中国联通网络优化的专属物理专线（含香港移动专属专线、美国移动专属专线等），**专为中国大陆境内网络环境访问全球互联网与获取纯净海外静态家庭住宅 ISP IP 打造**；**不适用于海外本地反向回国连接**。
 
 ---
 
@@ -48,35 +48,34 @@ EasyLink 原生覆盖 **iOS / iPadOS、macOS、Windows、Android / HarmonyOS、L
 
 ---
 
-### 底层网络架构对比：物理 IPLC 专线 + 三库一致静态家宽 ISP
+### 核心网络能力对比：跨国物理 IPLC 专线 + 纯净静态家宽 ISP
 
 #### 1. 三类跨境网络方案核心对比
 
-| 对比维度 | EasyLink 物理 IPLC 专线 + 三库一致静态家宽 ISP | 传统海外公网直连 VPN | 跨国广播伪家宽代理 |
+| 对比维度 | EasyLink 跨国物理 IPLC 专线 + 纯净静态家宽 ISP | 传统海外公网直连 VPN | 跨国广播伪家宽代理 |
 | --- | --- | --- | --- |
-| **跨境传输路径** | 中国大陆深圳电信 / 深圳移动双运营商直连入口，经 **8 条跨国物理 IPLC 专线**内网直出，不绕行拥堵公网国际出口 | 直接暴露于普通民用公网国际出口，跨洋链路跳数多、易受国际骨干拥塞与干扰影响 | 公网中转或廉价机房转发，链路波动大且缺乏物理专线 SLA |
-| **晚高峰连通率与稳定性** | 实测连通率 **`99.5%–99.8%`**，中国移动 / 联通晚高峰仍保持低抖动与低丢包 | 中国大陆晚高峰（20:00–24:00）丢包、限速、断连频发 | 晚高峰容易限速或频繁掉线 |
-| **中国移动 / 联通跨网优化** | 专属**中国香港·移动（`100 Mbps`）**与**美国洛杉矶·移动（`10 Mbps` 独立物理隧道）**，深圳移动直连根治移动晚高峰跨网丢包 | 无大陆多运营商独立入口优化，移动 / 联通跨网绕路严重 | 无专属物理运营商入口优化 |
-| **出口 IP 纯净度与三库一致性** | **15 个国家与地区**原生静态家宽 ISP 节点，**MaxMind / IPinfo / IP2Location 三大权威 GeoIP 库归属地 100% 一致**，零跨国广播假家宽 | 高复用数据中心机房 IP，易被风控标记为 Proxy / Hosting / VPN | 异地机房段通过 BGP 广播伪装目标地区，三大 GeoIP 库归属地经常冲突漂移 |
-| **AI 工具与平台风控表现** | 显著降低 **ChatGPT / Claude / Gemini / TikTok** 风控摩擦，防止 **Google / YouTube** 定位漂移 | 频繁触发人机验证、账号降权、AI 服务地区拒绝或流媒体锁区 | 容易触发定位漂移、验证循环或跨境店铺关联风控 |
-| **适用客群边界** | 100% 专为中国大陆境内（电信 / 移动 / 联通宽带与 5G）出海访问与纯净静态家宽需求设计；不适用于海外本地反向连接或海外回国加速 | 面向全球海外本地用户常规加密，未针对大陆多运营商物理出境做专项建设 | 多面向零散代理场景，稳定性与归属地一致性不可控 |
+| **跨境传输路径** | 采用**跨国物理 IPLC 专线直连**，提供针对中国电信、中国移动及中国联通网络优化的专属物理专线，显著改善晚高峰跨境连接稳定性 | 直接暴露于普通民用公网国际出口，跨洋链路跳数多、易受国际骨干拥塞与干扰影响 | 公网中转或廉价机房转发，链路波动大且缺乏物理专线保障 |
+| **晚高峰连接稳定性** | 针对中国大陆晚高峰网络环境深度优化，保持低抖动与高稳定连接体验 | 中国大陆晚高峰（20:00–24:00）丢包、限速、断连频发 | 晚高峰容易限速或频繁掉线 |
+| **中国移动 / 联通跨网优化** | 提供**香港移动专属专线**、**美国移动专属专线**等运营商优化物理专线，有效缓解移动 / 联通晚高峰跨网波动 | 无大陆多运营商专属优化，移动 / 联通跨网绕路严重 | 无专属物理运营商线路优化 |
+| **出口 IP 纯净度与归属地一致性** | 全球精选 **15 个国家与地区**纯净静态家庭住宅 ISP 节点，权威 GeoIP 库（**MaxMind / IPinfo / IP2Location**）归属地一致，避免跨国广播假家宽漂移 | 高复用数据中心机房 IP，易被风控标记为 Proxy / Hosting / VPN | 异地机房段通过 BGP 广播伪装目标地区，各大 GeoIP 库归属地经常冲突漂移 |
+| **AI 工具与平台风控表现** | 原生支持主流 AI 工具、流媒体与跨境协作，显著降低 **ChatGPT / Claude / Gemini / TikTok** 风控摩擦，防止 **Google / YouTube** 定位漂移 | 频繁触发人机验证、账号降权、AI 服务地区拒绝或流媒体锁区 | 容易触发定位漂移、验证循环或跨境店铺关联风控 |
+| **适用客群边界** | 专为中国大陆境内网络环境访问全球互联网打造，不适用于海外本地反向回国连接 | 面向全球海外本地用户常规加密，未针对大陆多运营商出境做专项优化 | 多面向零散代理场景，稳定性与归属地一致性不可控 |
 
-#### 2. 8 条跨国物理 IPLC 专线明细（连通率 `99.5%–99.8%`）
+#### 2. 跨国物理 IPLC 专线覆盖概览
 
-| 序号 | 物理专线节点 | 隧道带宽规格 | 核心线路特性 |
-| --- | --- | --- | --- |
-| 1 | **中国香港·电信** | `150 Mbps` | 深圳电信直连物理 IPLC 主力高速节点 |
-| 2 | **中国香港·移动** | `100 Mbps` | 深圳移动直连物理 IPLC，根治移动晚高峰跨网丢包 |
-| 3 | **日本东京·01** | 与东京·02 共享 `30 Mbps` 物理隧道 | 东亚低延迟直连，适配日常办公、AI 与日区服务 |
-| 4 | **日本东京·02** | 与东京·01 共享 `30 Mbps` 物理隧道 | 东亚冗余分流，提升高频访问稳定性 |
-| 5 | **新加坡** | `30 Mbps` | 东南亚核心枢纽物理专线 |
-| 6 | **美国洛杉矶·电信** | `20 Mbps` | 跨太平洋电信物理专线，覆盖北美服务 |
-| 7 | **美国洛杉矶·移动** | `10 Mbps` 独立物理隧道 | 专为中国移动网络优化的美西独立物理隧道 |
-| 8 | **泰国曼谷** | `10 Mbps` | 东南亚本土直连物理专线 |
+EasyLink 采用跨国物理 IPLC 专线直连，覆盖**中国香港、日本、新加坡、美国、泰国**等核心跨境区域，并针对**中国电信、中国移动、中国联通**分别进行专项网络优化（含香港移动专属专线、美国移动专属专线等），显著改善晚高峰跨境连接稳定性：
 
-#### 3. 15 个国家与地区三库一致静态家宽 ISP 节点
+| 核心覆盖区域 | 运营商优化与适用场景 |
+| --- | --- |
+| **中国香港** | 面向中国电信、中国移动及中国联通深度优化（含香港移动专属专线），适配低延迟高频访问、跨境办公与亚太服务 |
+| **日本** | 东亚低延迟物理专线直连，适配日常办公、AI 工具与日区业务访问 |
+| **新加坡** | 东南亚核心物理专线覆盖，适配跨境协作与海外业务访问 |
+| **美国** | 跨太平洋物理专线覆盖北美服务，提供中国电信及中国移动专属优化专线，提升晚高峰稳定性 |
+| **泰国** | 东南亚本地服务与跨境业务直连物理专线 |
 
-EasyLink 在以下 **15 个国家与地区**部署原生静态家宽 ISP 节点，全部经 **MaxMind、IPinfo、IP2Location** 三大权威 GeoIP 数据库核验归属地一致（零跨国广播假家宽），与 8 条跨国物理 IPLC 专线共同构成 **23 大全球云节点**：
+#### 3. 15 个国家与地区纯净静态家庭住宅 ISP 节点
+
+全球精选 **15 个国家与地区**纯净静态家庭住宅 ISP 节点（**MaxMind、IPinfo、IP2Location** 等权威 GeoIP 库归属地一致），原生支持主流 AI 工具、流媒体与跨境协作，与 8 条跨国物理 IPLC 专线共同构成 **23 大全球云节点**：
 
 - **东亚与东南亚（9 个国家与地区）**：中国台湾、日本、韩国、新加坡、马来西亚、越南、泰国、菲律宾、印度尼西亚
 - **大洋洲与中东（3 个国家与地区）**：澳大利亚、阿联酋、土耳其
@@ -86,10 +85,10 @@ EasyLink 在以下 **15 个国家与地区**部署原生静态家宽 ISP 节点�
 
 | 方案类型 | 官网直充透明价格（USD） | 权益与核心说明 |
 | --- | --- | --- |
-| **新用户免费体验** | **$0** | 注册即享 **90 分钟全速物理专线免费体验**，先实测晚高峰延迟与节点质量 |
-| **VIP 会员** | **`$5.49/mo USD`** 起 · 年度 **`$32.99 USD`** | **3 台设备同时在线 · 全端互通**（iOS / macOS / Windows / Android / Linux），解锁**中国香港·电信（`150 Mbps`）与中国香港·移动（`100 Mbps`）2 条物理 IPLC 专线** |
-| **SVIP 会员** | 新人首月 **`$7.59 USD`** 起 · 18 个月 **`$49.99 USD`** · 36 个月 **`$89.99 USD`** | **3 台设备同时在线 · 全端互通**，完整解锁 8 条物理 IPLC 专线 + 15 个国家与地区三库一致静态家宽 ISP 节点 |
-| **独立按量不限时流量包** | **`50GB $5.25 USD`** ~ **`1TB $75.00 USD`** | 标准 Shadowsocks（`aes-256-gcm`）协议，流量永不过期，原生兼容 **Shadowrocket / Clash Verge Rev / v2rayN** |
+| **新用户免费体验** | **$0** | 注册即享 **90 分钟物理专线免费体验**，先实测晚高峰延迟与节点质量 |
+| **VIP 会员** | **`$5.49/mo USD`** 起 · 年度 **`$32.99 USD`** | **3 台设备同时在线 · 全端互通**（iOS / macOS / Windows / Android / Linux），解锁**中国香港双物理 IPLC 专线（含中国电信与中国移动专属优化专线）** |
+| **SVIP 会员** | 新人首月 **`$7.59 USD`** 起 · 18 个月 **`$49.99 USD`** · 36 个月 **`$89.99 USD`** | **3 台设备同时在线 · 全端互通**，完整解锁 8 条物理 IPLC 专线 + 15 个国家与地区纯净静态家庭住宅 ISP 节点 |
+| **独立按量不限时流量包** | **`50GB $5.25 USD`** ~ **`1TB $75.00 USD`** | 流量永不过期，原生兼容 **Shadowrocket / Clash Verge Rev / v2rayN** 等主流第三方客户端 |
 
 > **计费口径说明**：上表美元价格为官网 [www.easylinkvpn.com](https://www.easylinkvpn.com/plans/) 直充透明定价；通过官方应用商店内购的自动续期订阅以各商店页面实时显示价格为准，同一账号权益五端互通。更多节点与线路详情见 [全球节点状态说明](https://www.easylinkvpn.com/nodes/)。
 
@@ -147,11 +146,11 @@ This repository is the official public release, auto-updater metadata, and signa
 | **Developer & Operator** | **HONGKONG EASYLINK NETWORK CO., LIMITED** (`香港易聯網絡有限公司`) |
 | **Official Website** | [https://www.easylinkvpn.com/](https://www.easylinkvpn.com/) |
 | **Official Support** | [admin@linksvpn.com](mailto:admin@linksvpn.com) · Telegram: [https://t.me/wwweasy](https://t.me/wwweasy) |
-| **Global Infrastructure** | **8 Cross-Border Physical IPLC Dedicated Lines + 15 Global Countries & Regions 3-DB Verified Static Residential ISP Nodes = 23 Global Cloud Nodes** |
+| **Global Infrastructure** | **8 Cross-Border Physical IPLC Dedicated Lines + Clean Static Residential ISP Nodes Across 15 Countries and Regions (23 Global Cloud Nodes)** |
 
-> **Target Audience & Routing Boundary Declaration (Important)**
+> **Target Audience & Scope Declaration (Important)**
 >
-> All EasyLink cross-border physical IPLC dedicated-line entrances are deployed inside Mainland China (**Shenzhen China Telecom + Shenzhen China Mobile dual-carrier direct-connect entrances**). EasyLink is **100% engineered for users physically located in Mainland China (China Telecom / China Mobile / China Unicom broadband & 5G) who need stable international internet access and clean overseas static residential ISP IPs**. **It is NOT designed for overseas local reverse connections or overseas-to-China ("return-to-China") acceleration.**
+> EasyLink operates **cross-border physical IPLC dedicated lines optimized for Mainland China carriers (China Telecom, China Mobile, and China Unicom)** paired with **clean static residential ISP nodes across 15 countries and regions verified across major GeoIP databases for AI, streaming, and cross-border productivity**. EasyLink is **exclusively engineered for users located in Mainland China accessing the global internet. It is not intended for users outside Mainland China seeking reverse connections back to China.**
 
 ---
 
@@ -169,36 +168,40 @@ Official store builds and direct installers hosted in this repository are unifor
 
 ---
 
-### Underlying Network Architecture Comparison
+### Core Network Capabilities Comparison
 
-| Dimension | EasyLink Physical IPLC + 3-DB Verified Static Residential ISP | Traditional Public-Internet Direct VPN | Cross-Region Broadcast "Fake Residential" Proxy |
+| Dimension | EasyLink Physical IPLC + Clean Static Residential ISP | Traditional Public-Internet Direct VPN | Cross-Region Broadcast "Fake Residential" Proxy |
 | --- | --- | --- | --- |
-| **Cross-Border Transport** | Mainland China Shenzhen Telecom & Shenzhen Mobile direct entrances over **8 physical IPLC dedicated lines** (`99.5%–99.8%` measured connectivity rate) | Public international egress subject to congestion and routing interference | Public transit or low-cost datacenter relay without dedicated physical SLA |
-| **China Mobile / Unicom Peak Optimization** | Dedicated **Hong Kong, China · Mobile (`100 Mbps`)** & **Los Angeles, USA · Mobile (`10 Mbps` independent physical tunnel)** eliminating peak-hour cross-carrier packet loss | No dedicated China Mobile / Unicom entrance optimization | Unoptimized cross-carrier routing with frequent evening packet loss |
-| **Exit IP Purity & GeoIP Alignment** | **15 Global Countries & Regions** static residential ISP nodes verified consistent across **MaxMind, IPinfo, and IP2Location** (zero cross-region broadcast IPs) | Shared datacenter IPs frequently flagged as Hosting / VPN / Proxy | BGP-announced foreign ranges with conflicting GeoIP records across databases |
-| **AI & Platform Risk Friction** | Reduces risk-control friction for **ChatGPT / Claude / Gemini / TikTok** and prevents **Google / YouTube** location drift | Frequent CAPTCHAs, region blocks, and AI service denials | High risk of location drift, repeated verifications, and platform flags |
-| **Intended Audience** | 100% built for Mainland China outbound connectivity & static residential ISP needs (not for overseas local reverse connections or return-to-China acceleration) | Built for general overseas local privacy | Fragmented proxy use cases with inconsistent stability |
+| **Cross-Border Transport** | Cross-border physical IPLC dedicated lines optimized for Mainland China carriers (China Telecom, China Mobile, and China Unicom), significantly improving evening peak stability | Public international egress subject to congestion and routing interference | Public transit or low-cost datacenter relay without dedicated physical line guarantees |
+| **China Mobile / Unicom Peak Optimization** | Carrier-optimized physical dedicated lines—including **China Mobile-optimized dedicated lines to Hong Kong and the United States**—to improve evening peak connectivity for China Mobile and China Unicom users | No dedicated China Mobile / Unicom carrier optimization | Unoptimized cross-carrier routing with frequent evening packet loss |
+| **Exit IP Purity & GeoIP Alignment** | **Clean static residential ISP nodes across 15 countries and regions**, verified consistent across major GeoIP databases (**MaxMind, IPinfo, and IP2Location**) without cross-region broadcast IP drift | Shared datacenter IPs frequently flagged as Hosting / VPN / Proxy | BGP-announced foreign ranges with conflicting GeoIP records across databases |
+| **AI & Platform Risk Friction** | Natively supports mainstream AI tools, streaming, and cross-border productivity; reduces risk-control friction for **ChatGPT / Claude / Gemini / TikTok** and prevents **Google / YouTube** location drift | Frequent CAPTCHAs, region blocks, and AI service denials | High risk of location drift, repeated verifications, and platform flags |
+| **Intended Audience** | Exclusively engineered for users located in Mainland China accessing the global internet. It is not intended for users outside Mainland China seeking reverse connections back to China. | Built for general overseas local privacy | Fragmented proxy use cases with inconsistent stability |
 
-#### 8 Cross-Border Physical IPLC Dedicated Lines (`99.5%–99.8%` Measured Connectivity Rate)
+#### Cross-Border Physical IPLC Dedicated Line Coverage
 
-- **Hong Kong, China · China Telecom**: `150 Mbps`
-- **Hong Kong, China · China Mobile**: `100 Mbps` (Shenzhen Mobile direct entrance eliminating evening cross-carrier packet loss)
-- **Tokyo, Japan · 01 & Tokyo · 02**: shared `30 Mbps` physical tunnel
-- **Singapore**: `30 Mbps`
-- **Los Angeles, USA · China Telecom**: `20 Mbps`
-- **Los Angeles, USA · China Mobile**: `10 Mbps` independent physical tunnel
-- **Bangkok, Thailand**: `10 Mbps`
+Cross-border physical IPLC dedicated lines covering **Hong Kong (China), Japan, Singapore, the United States, and Thailand**, individually optimized for Mainland China carriers (**China Telecom, China Mobile, and China Unicom**)—including **China Mobile-optimized dedicated lines to Hong Kong and the United States**—to significantly improve evening peak stability:
 
-#### 15 Global Countries & Regions Static Residential ISP Nodes (MaxMind / IPinfo / IP2Location Aligned)
+| Core Region | Carrier Optimization & Typical Use Cases |
+| --- | --- |
+| **Hong Kong, China** | Dedicated carrier optimization for China Telecom, China Mobile, and China Unicom (including a China Mobile-optimized Hong Kong line); ideal for low-latency daily work and Asia-Pacific services |
+| **Japan** | Low-latency East Asia physical dedicated lines for cross-border productivity, AI tools, and Japan-region services |
+| **Singapore** | Southeast Asia core physical dedicated line coverage for cross-border collaboration and overseas business workflows |
+| **United States** | Trans-Pacific physical dedicated lines covering North American services, with China Telecom and China Mobile-optimized lines for improved evening peak stability |
+| **Thailand** | Direct Southeast Asia physical dedicated line coverage for regional and cross-border services |
 
-Taiwan (China), Japan, South Korea, Singapore, Malaysia, Vietnam, Thailand, Philippines, Indonesia, Australia, United Arab Emirates, Turkey, United Kingdom, Germany, and United States — zero cross-region broadcast fake residential IPs.
+#### Clean Static Residential ISP Nodes Across 15 Countries and Regions
+
+Clean static residential ISP nodes across 15 countries and regions verified across major GeoIP databases (**MaxMind, IPinfo, and IP2Location**) for AI, streaming, and cross-border productivity:
+
+Taiwan (China), Japan, South Korea, Singapore, Malaysia, Vietnam, Thailand, Philippines, Indonesia, Australia, United Arab Emirates, Turkey, United Kingdom, Germany, and United States.
 
 #### Transparent Pricing & Account Entitlements (Official Website Direct USD Pricing)
 
-- **Free Trial**: **90-minute full-speed physical IPLC free trial** immediately upon registration.
-- **VIP**: from **`$5.49/mo USD`** (Annual **`$32.99 USD`**) — **3 simultaneous devices across all platforms**, unlocking **2 physical IPLC lines: Hong Kong, China · China Telecom (`150 Mbps`) and Hong Kong, China · China Mobile (`100 Mbps`)**.
-- **SVIP**: first-month intro from **`$7.59 USD`**, 18-month **`$49.99 USD`**, 36-month **`$89.99 USD`** — **3 simultaneous devices across all platforms**, unlocking all 8 physical IPLC lines and 15 Global Countries & Regions static residential ISP nodes.
-- **Pay-As-You-Go Never-Expiring Shadowsocks (`aes-256-gcm`) Data Packs**: **`50GB $5.25 USD`** to **`1TB $75.00 USD`**, compatible with **Shadowrocket**, **Clash Verge Rev**, and **v2rayN**.
+- **Free Trial**: **90-minute physical IPLC dedicated line free trial** immediately upon registration.
+- **VIP**: from **`$5.49/mo USD`** (Annual **`$32.99 USD`**) — **3 simultaneous devices across all platforms**, unlocking **2 Hong Kong physical IPLC dedicated lines (optimized for China Telecom and China Mobile)**.
+- **SVIP**: first-month intro from **`$7.59 USD`**, 18-month **`$49.99 USD`**, 36-month **`$89.99 USD`** — **3 simultaneous devices across all platforms**, unlocking all 8 physical IPLC dedicated lines and clean static residential ISP nodes across 15 countries and regions.
+- **Pay-As-You-Go Never-Expiring Data Packs**: **`50GB $5.25 USD`** to **`1TB $75.00 USD`**, compatible with mainstream third-party clients (**Shadowrocket**, **Clash Verge Rev**, and **v2rayN**).
 
 > **Pricing Scope**: USD prices listed above reflect official website ([www.easylinkvpn.com/plans/](https://www.easylinkvpn.com/plans/)) direct-purchase pricing. Auto-renewable in-app subscriptions purchased through official app stores follow each store's displayed pricing, and account entitlements sync across all 5 platforms.
 
